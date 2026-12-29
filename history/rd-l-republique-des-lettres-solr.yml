@@ -1,7 +1,7 @@
 url: https://search.republique-des-lettres.ch/solr/public/select?q=*:*&facet=on&facet.field=type&rows=0&wt=json
 status: up
 code: 200
-responseTime: 136
-lastUpdated: 2026-12-28T23:02:45.017Z
+responseTime: 155
+lastUpdated: 2026-12-29T23:03:10.073Z
 startTime: 2026-09-18T07:16:02.254Z
 generator: Upptime <https://github.com/upptime/upptime>
